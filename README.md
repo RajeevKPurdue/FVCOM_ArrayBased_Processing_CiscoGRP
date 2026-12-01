@@ -9,8 +9,6 @@ A volumetric analysis of Cisco habitat using a GRP (growth rate potential) model
 
 The regex file pattern for reading in files is due to variable file size, dates and structure where the FVCOM can generate output files that contain 23 hours of one day and 1 hour of the next day (..lehf dirs...). 
 
-Assess your file structure, timescales of summary, etc., etc., etc., and modify appropriately for your task.
-
 ## Attribution
 
 ## Citation
